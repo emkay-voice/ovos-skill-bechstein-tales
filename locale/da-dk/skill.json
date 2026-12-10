@@ -1,0 +1,20 @@
+{
+  "skill_id": "ovos-skill-bechstein-tales.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-bechstein-tales",
+  "package_name": "ovos-skill-bechstein-tales",
+  "pip_spec": "ovos-skill-bechstein-tales",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Bechstein Eventyr (udbyder)",
+  "description": "Ludwig Bechsteins tyske eventyr, udbyder til ovos-common-reading-pipeline-plugin. Kun på tysk, ingen oversættelse.",
+  "examples": [],
+  "tags": [
+    "entertainment",
+    "stories",
+    "fairytales",
+    "bechstein",
+    "german",
+    "provider"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-bechstein-tales/main/story-512.png"
+}
