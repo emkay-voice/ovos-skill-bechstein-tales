@@ -35,7 +35,7 @@ pip install ovos-skill-bechstein-tales ovos-common-reading-pipeline-plugin
 ## Story index
 
 The story index (title, anchor per story) is **bundled with this
-package** (`locale/de-de/index.json`), not scraped live - browsing/
+package** (`locale/de-DE/index.json`), not scraped live - browsing/
 matching needs no internet at all. Only fetching a specific story's
 actual text (once chosen) needs a live request to Project Gutenberg.
 
