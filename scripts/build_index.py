@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds locale/de-de/index.json - a bundled title -> {url, anchor}
+"""Builds locale/de-DE/index.json - a bundled title -> {url, anchor}
 mapping for Ludwig Bechstein's Märchenbuch (Project Gutenberg #63465).
 Run once at dev time; the generated index.json is what actually ships
 with the package (no internet needed to browse/match titles - see
@@ -55,6 +55,6 @@ def build_index():
 if __name__ == "__main__":
     index = build_index()
     print(f"Built index with {len(index)} stories")
-    with open("locale/de-de/index.json", "w", encoding="utf-8") as f:
+    with open("locale/de-DE/index.json", "w", encoding="utf-8") as f:
         json.dump(index, f, ensure_ascii=False, indent=2, sort_keys=True)
-    print("Wrote locale/de-de/index.json")
+    print("Wrote locale/de-DE/index.json")
